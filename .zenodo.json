@@ -8,8 +8,7 @@
   ],
   "description": "<p>Una inclusiva simplificación de la ortografía en la lengua española, con reglas fonémicas y fonéticas en dos versiones (v1 y v2) para transcripción y simplificación de texto.</p>\n<p>Live demo: <a href='https://harmotus.github.io/ortografia-simplificada/'>https://harmotus.github.io/ortografia-simplificada/</a></p>",
   "access_right": "open",
-  "license": "MIT",
-  "language": "spa",
+  "license": "mit",
   "keywords": [
     "ortografia",
     "simplificacion",
@@ -27,13 +26,5 @@
     "inclusiva",
     "javascript",
     "html5"
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/harmotus/syllable-separator",
-      "relation": "isrelatedto",
-      "scheme": "url",
-      "resource_type": "software"
-    }
   ]
 }
